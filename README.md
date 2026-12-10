@@ -88,3 +88,11 @@ Run retention campaigns in September–October, before the November peak.
 - The December 2009 cohort includes customers who had bought before the data starts
 - SQL was written and tested in SQLite (Google Colab); it uses CTEs and window functions that carry over
   to MySQL with minor date-function changes
+
+## Future work
+Customer lifetime value, churn prediction model, K-means clustering to compare with RFM rules,
+net returns analysis, and product basket analysis.
+
+## Author
+**Arsha H R** · Data Analyst  
+[LinkedIn](https://www.linkedin.com/in/arsha-hr) · [GitHub](https://github.com/arsha-hr)
