@@ -31,12 +31,13 @@ gift retailer, split across two sheets. The raw data is not included in this rep
 
 **Result:** 1,067,371 raw rows → 776,840 clean rows, 5,853 customers, £17.08M revenue.
 
-##Key findings
+ ## Key findings
 - **Revenue:** £17.08M from 36,613 orders; average order value £466.56; 72.3% of customers ordered more than once
 - **Concentration:** Champions are 22.5% of customers but generate 68.8% of revenue; the top 20% of customers generate 77%
 - **At risk:** 682 high-value customers (At Risk and Can't Lose Them) have not bought recently
 - **Retention:** only about 20% of new customers buy again the following month; cohorts that start in September–October retain best
 - **Seasonality:** revenue peaks in November; the UK accounts for about 84% of revenue
+
 
 ## Method
 - **RFM:** Recency (days since last purchase, snapshot date 10 Dec 2011), Frequency (number of orders),
@@ -65,6 +66,7 @@ gift retailer, split across two sheets. The raw data is not included in this rep
 | New Customers | Welcome email series and a first-reorder offer |
 | At Risk / Can't Lose Them | Win-back campaign with a personal offer |
 | Hibernating / Lost | Low-cost reactivation email, then stop |
+
 Run retention campaigns in September–October, before the November peak.
 
 ## Repository structure
@@ -75,6 +77,7 @@ Run retention campaigns in September–October, before the November peak.
 ├── data/                     # rfm_segments.csv, cohort_retention.csv
 ├── powerbi/                  # dashboard file and screenshots
 └── report/                   # project report (PDF)
+```
 
 ## Limitations
 - Customers without an ID (about 23% of rows) are excluded
@@ -85,12 +88,3 @@ Run retention campaigns in September–October, before the November peak.
 - The December 2009 cohort includes customers who had bought before the data starts
 - SQL was written and tested in SQLite (Google Colab); it uses CTEs and window functions that carry over
   to MySQL with minor date-function changes
-
-## Future work
-Customer lifetime value, churn prediction model, K-means clustering to compare with RFM rules,
-net returns analysis, and product basket analysis.
-
-## Author
-**Arsha H R** · Data Analyst  
-[LinkedIn](https://www.linkedin.com/in/arsha-hr) · [GitHub](https://github.com/arsha-hr)
-
