@@ -73,10 +73,10 @@ Run retention campaigns in September–October, before the November peak.
 ```
 ├── README.md
 ├── notebooks/retail_rfm_analysis.ipynb
-├── sql/                      # KPI, RFM and cohort queries
-├── data/                     # rfm_segments.csv, cohort_retention.csv
-├── powerbi/                  # dashboard file and screenshots
-└── report/                   # project report (PDF)
+├── sql/                      
+├── data/                      
+├── powerbi/                   
+└── report/                    
 ```
 
 ## Limitations
